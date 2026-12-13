@@ -199,7 +199,7 @@ class WGPUGraphicsContext(GraphicsContext):
         self.blurred_atlas_texture: wgpu.GPUTexture | None = None
 
         # Screen renderer
-        self.screen_renderer: WGPUScreenRenderer | None = None  # ty: ignore[invalid-mutable-override]
+        self.screen_renderer: WGPUScreenRenderer | None = None  # ty: ignore[incompatible-mutable-override]
 
         # Glyph renderer for off-screen rendering
         self.glyph_renderer: WGPUGlyphRenderer | None = None

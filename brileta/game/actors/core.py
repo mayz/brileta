@@ -881,7 +881,7 @@ class NPC(Character):
     functionality still comes from the components.
     """
 
-    ai: AIComponent  # ty: ignore[invalid-mutable-override]
+    ai: AIComponent  # ty: ignore[incompatible-mutable-override]
 
     def __init__(
         self,
